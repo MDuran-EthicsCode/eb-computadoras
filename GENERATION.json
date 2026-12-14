@@ -1,0 +1,44 @@
+{
+  "specification": {
+    "name": "ERP Computers",
+    "description": "",
+    "entity_name": "product",
+    "stack": {
+      "frontend": "react",
+      "backend": "fastapi",
+      "database": "postgresql"
+    },
+    "fields": [
+      {
+        "name": "product_name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "price",
+        "type": "decimal",
+        "required": true
+      },
+      {
+        "name": "stock",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "active",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  "checks": [
+    "paths",
+    "size",
+    "python_syntax",
+    "json_syntax"
+  ],
+  "runtime_tests_executed": false,
+  "scaffold_version": "3",
+  "validation_command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./Validate.ps1",
+  "status": "source_checked_runtime_pending"
+}
